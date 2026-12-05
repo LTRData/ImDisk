@@ -6,7 +6,7 @@ ImDisk is a virtual disk driver for Windows. It emulates hard disk partitions, f
 
 **ImDisk uses a legacy design and is not recommended for recent versions of Windows.** Its design preserves compatibility with systems as old as Windows NT 3.51, and many applications written for Windows Vista and later require features it does not provide.
 
-No new features are planned for this repository. Maintenance has continued: the May 2026 changes include a driver bug fix, installer and signing updates, and an ImDiskNet update. This does not remove the design limitations on modern Windows, including Windows 10 and 11.
+ImDisk is no longer actively developed. No new features are planned for this repository, but serious security-related issues will be addressed. Maintenance has continued: the May 2026 changes include a driver bug fix, installer and signing updates, and an ImDiskNet update. This does not remove the design limitations on modern Windows, including Windows 10 and 11.
 
 Further feature development by the original author is focused on [Arsenal Image Mounter](https://github.com/ArsenalRecon/Arsenal-Image-Mounter). It emulates complete disks and works in many scenarios where applications expect physical disks. ImDisk remains available for older systems and specific uses that fit its partition/volume-level design.
 
@@ -60,3 +60,10 @@ The managed projects are collected in [ImDiskNet.slnx](https://github.com/LTRDat
 ## Copyright and licensing
 
 See [LICENSE.md](https://github.com/LTRData/ImDisk/blob/master/LICENSE.md) for copyright notices, license terms and information about alternative commercial licensing.
+
+## Developer documentation
+
+- [Build and test instructions](BUILD.md)
+- [Architecture](ARCHITECTURE.md)
+- [Contributing](CONTRIBUTING.md)
+- [AI coding agent instructions](AGENTS.md)
