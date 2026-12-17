@@ -9,7 +9,7 @@
     <Title>DiscUtilsDevio</Title>
     <Description>ImDisk Devio for DiscUtils library</Description>
 
-    <TargetFrameworks>net46;net48;net8.0;net9.0;net10.0</TargetFrameworks>
+    <TargetFrameworks>net46;net48;net11.0;net10.0</TargetFrameworks>
 
   </PropertyGroup>
 
