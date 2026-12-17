@@ -18,7 +18,7 @@ The root [Makefile](Makefile), [dirs](dirs) and WDK 7 property sheets reflect th
 
 ## Managed source
 
-The VB.NET projects are in [ImDiskNet/ImDiskNet.slnx](ImDiskNet/ImDiskNet.slnx). Use an SDK supporting the declared target frameworks (including .NET 10) and the relevant .NET Framework targeting packs; use a Visual Studio/MSBuild version supporting SLNX if building the complete solution. See individual project files and [managed properties](ImDiskNet/Directory.build.props) for dependencies and configuration.
+The VB.NET projects are in [ImDiskNet/ImDiskNet.slnx](ImDiskNet/ImDiskNet.slnx). Use an SDK supporting the declared target frameworks (including .NET 11 for DiscUtilsDevio) and the relevant .NET Framework targeting packs; use a Visual Studio/MSBuild version supporting SLNX if building the complete solution. See individual project files and [managed properties](ImDiskNet/Directory.Build.props) for dependencies and configuration.
 
 For a focused API build:
 
